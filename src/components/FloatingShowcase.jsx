@@ -19,7 +19,7 @@ const FloatingShowcase = () => {
         {/* Floating video */}
         <div className="relative">
           <video
-            src="public/videos/dashboard.mp4"
+            src="/public/videos/dashboard.mp4"
             autoPlay
             loop
             muted
